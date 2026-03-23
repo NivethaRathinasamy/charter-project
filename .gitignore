@@ -1,0 +1,20 @@
+# Compiled files
+target/
+*.class
+
+# Logs
+*.log
+
+# IDE
+.idea/
+*.iml
+.project
+.classpath
+.settings/
+
+# OS
+.DS_Store
+
+# H2 database
+*.mv.db
+*.trace.db
